@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — NexaCore Labs Software House</title>
+  <meta name="description" content="Learn about NexaCore Labs — our engineering culture, delivery process, security standards, and technology stack." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="NexaCore Labs Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+            <line x1="12" y1="22" x2="12" y2="15.5"></line>
+            <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
+          </svg>
+        </span>
+        <span>
+          NexaCore Labs
+          <span class="brand-sub">Software House</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="index.html#products">Live Demos</a>
+        <a href="products.html">Full Catalog</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#pricing">Licensing</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="products.html" class="btn btn-secondary btn-sm">View Products</a>
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Book a Demo</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Who We Are</span>
+        <h1>Engineering Reliable Software That <span class="gradient-text">Runs Real Businesses</span></h1>
+        <p>
+          NexaCore Labs combines product-company speed with bespoke engineering rigor—helping
+          enterprises automate operations, empower sales teams, and power digital finance.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">How We Deliver</span>
+          <h2>Our 4-Stage Delivery Blueprint</h2>
+          <p>Transparent sprints, weekly live demos, and zero-surprise launches.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <span class="product-tag">Step 01</span>
+            <h3>Discovery &amp; Architecture</h3>
+            <p>We map your workflows, compliance rules, and user roles into a clear technical blueprint.</p>
+          </article>
+          <article class="card">
+            <span class="product-tag">Step 02</span>
+            <h3>UI/UX Prototyping</h3>
+            <p>Interactive screens and brand styling approved before heavy engineering begins.</p>
+          </article>
+          <article class="card">
+            <span class="product-tag">Step 03</span>
+            <h3>Agile Engineering &amp; QA</h3>
+            <p>Weekly staging builds, automated test suites, and security vulnerability checks.</p>
+          </article>
+          <article class="card">
+            <span class="product-tag">Step 04</span>
+            <h3>Launch &amp; 24/7 SLA</h3>
+            <p>Zero-downtime deployment, team training, monitoring, and ongoing feature evolution.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Security &amp; Stack</span>
+          <h2>Built on Proven Modern Technology</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Frontend &amp; Mobile</h3>
+            <p>Responsive web portals and cross-platform native-speed apps with offline resilience.</p>
+            <div class="card-meta">
+              <span class="pill">React / Next.js</span>
+              <span class="pill">TypeScript</span>
+              <span class="pill">Flutter</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Backend &amp; Data</h3>
+            <p>High-concurrency APIs, ACID-compliant financial ledgers, and real-time event queues.</p>
+            <div class="card-meta">
+              <span class="pill">Node.js / NestJS</span>
+              <span class="pill">Python / FastAPI</span>
+              <span class="pill">PostgreSQL &amp; Redis</span>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Security &amp; Cloud</h3>
+            <p>Encrypted data at rest &amp; in transit, RBAC permissions, 2FA, and containerized deployments.</p>
+            <div class="card-meta">
+              <span class="pill">AES-256 / TLS 1.3</span>
+              <span class="pill">Docker &amp; K8s</span>
+              <span class="pill">AWS / Azure</span>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:44px;">
+          <a href="index.html#contact" class="btn btn-primary">Partner With NexaCore Labs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none; padding-top:0;">
+        <span>&copy; <span id="yearSpan">2026</span> NexaCore Labs. All rights reserved.</span>
+        <div style="display:flex; gap:20px;">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
